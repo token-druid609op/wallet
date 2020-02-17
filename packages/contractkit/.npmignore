@@ -1,4 +1,5 @@
 /.devchain/
+/.devchain.tar.gz
 /coverage/
 /node_modules/
 /src/
