@@ -18,7 +18,7 @@ export const MOCK_BLOCKCHAIN_API_EXCHANGE_RATE = JSON.stringify({
 
 const createMoonpayQuoteResponse = (
   fiatCurrency: string,
-  digitalCurreny: string,
+  digitalCurrency: string,
   paymentMethod: string
 ) =>
   JSON.stringify({
@@ -38,7 +38,7 @@ const createMoonpayQuoteResponse = (
       updatedAt: 'currency_updatedAt',
       type: 'currency_type',
       name: 'currency_type',
-      code: digitalCurreny,
+      code: digitalCurrency,
       precision: 1,
       addressRegex: 'addressRegex',
       testnetAddressRegex: 'testnetAddressRegex',
