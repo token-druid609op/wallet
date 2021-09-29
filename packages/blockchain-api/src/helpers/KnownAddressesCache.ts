@@ -39,5 +39,4 @@ class KnownAddressesCache {
 }
 
 export const knownAddressesCache = new KnownAddressesCache()
-
 export default knownAddressesCache
